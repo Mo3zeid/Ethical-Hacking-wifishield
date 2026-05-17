@@ -1,0 +1,200 @@
+WifiShield AI - Full Packet Inference Log
+==========================================
+[15:21:13] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:13] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:13] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:13] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:14] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:15] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:17] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:18] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 77.3% | SAFE
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 76.2% | SAFE
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:42] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.4% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.7% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.7% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:43] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:44] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:45] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 39 | Conf: 0.5% | SAFE
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:52] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:53] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:54] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:54] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:54] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 1 | Conf: 0.0% | SAFE
+[15:21:54] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -60 | S: 0 | Conf: 0.0% | SAFE
+[15:21:55] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:55] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:56] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 3 | Conf: 97.6% | ROGUE AP DETECTED
+[15:21:57] DNN (Evil Twin) | SSID: Simul | BSSID: dd:ee:11 | R: -33 | S: 0 | Conf: 28.9% | SAFE
+[15:22:13] LSTM (ARP) | MAC: 96:49:00:ce:f0:0b | Conf: 98.5% | ATTACK DETECTED
+[15:22:13] LSTM (ARP) | MAC: 96:49:00:ce:f0:0b | Conf: 91.9% | ATTACK DETECTED
+[15:22:14] LSTM (ARP) | MAC: 96:49:00:ce:f0:0b | Conf: 75.1% | SAFE
+[15:22:33] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 82.3% | ATTACK DETECTED
+[15:22:33] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 82.8% | ATTACK DETECTED
+[15:22:33] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 84.6% | ATTACK DETECTED
+[15:22:33] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 81.3% | ATTACK DETECTED
+[15:22:33] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 76.3% | SAFE
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:34] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.7% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:35] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.7% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.7% | ATTACK DETECTED
+[15:22:36] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:37] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.6% | ATTACK DETECTED
+[15:22:37] LSTM (ARP) | MAC: aa:bb:cc:dd:ee:ff | Conf: 98.5% | ATTACK DETECTED

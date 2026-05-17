@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WifiShield — Security Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    /* ═══════════════════════════════════════════════════
+       WIFISHIELD — EYE COMFORTABLE PRO DASHBOARD
+       Fonts: Outfit (Headers), Inter (Body), JetBrains (Data)
+    ═══════════════════════════════════════════════════ */
+    :root {
+      /* Soft Dark Theme Palette */
+      --bg-base:      #0F172A; /* Slate 900 */
+      --bg-surface:   #1E293B; /* Slate 800 */
+      --bg-elevated:  #334155; /* Slate 700 */
+      
+      --text-main:    #F8FAFC; /* Slate 50 */
+      --text-muted:   #94A3B8; /* Slate 400 */
+      --text-faint:   #64748B; /* Slate 500 */
+      
+      --border-subtle:#334155; 
+      
+      /* Soft Pastel Accents */
+      --accent-safe:  #4ADE80; /* Soft Green */
+      --accent-safe-bg: rgba(74, 222, 128, 0.1);
+      
+      --accent-warn:  #FBBF24; /* Soft Amber */
+      --accent-warn-bg: rgba(251, 191, 36, 0.1);
+      
+      --accent-high:  #FB923C; /* Soft Orange */
+      --accent-high-bg: rgba(251, 146, 60, 0.1);
+      
+      --accent-crit:  #F87171; /* Soft Red */
+      --accent-crit-bg: rgba(248, 113, 113, 0.1);
+      
+      --accent-brand: #38BDF8; /* Soft Cyan/Blue */
+      
+      --f-heading: 'Outfit', sans-serif;
+      --f-body: 'Inter', sans-serif;
+      --f-mono: 'JetBrains Mono', monospace;
+      
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--f-body);
+      background-color: var(--bg-base);
+      color: var(--text-main);
+      font-size: 14px;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* ═══ ANIMATIONS ═════════════════════════════════════ */
+    @keyframes softPulse {
+      0% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.4); }
+      70% { box-shadow: 0 0 0 10px rgba(248, 113, 113, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0); }
+    }
+
+    /* ═══ NAVBAR ═════════════════════════════════════════ */
+    .navbar {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-logo {
+      font-family: var(--f-heading);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: 0.5px;
+    }
+
+    .nav-logo span { color: var(--accent-brand); }
+    
+    .nav-subtitle {
+      font-size: 13px;
+      color: var(--text-faint);
+      border-left: 1px solid var(--border-subtle);
+      padding-left: 12px;
+    }
+
+    .nav-meta {
+      font-family: var(--f-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--bg-base);
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    /* ═══ MAIN LAYOUT ════════════════════════════════════ */
+    .container {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 32px;
+      padding: 32px;
+      max-width: 1600px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* ═══ SIDEBAR ════════════════════════════════════════ */
+    .sidebar {
+      position: sticky;
+      top: 90px;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .nav-menu {
+      background: var(--bg-surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .nav-item {
+      display: block;
+      padding: 12px 20px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border-subtle);
+      transition: all 0.2s;
+    }
+    .nav-item:last-child { border-bottom: none; }
+    .nav-item:hover { background: var(--bg-elevated); color: var(--text-main); }
+
+    .summary-card {
+      background: var(--bg-surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border-subtle);
+      padding: 20px;
+    }
+
+    .summary-title {
+      font-family: var(--f-heading);
+      font-size: 14px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+
+    .stat-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+    
+    .stat-count {
+      font-family: var(--f-mono);
+      font-weight: 600;
+    }
+
+    /* ═══ DASHBOARD CONTENT ══════════════════════════════ */
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    /* ═══ CRITICAL ALERTS ════════════════════════════════ */
+    .alert-banner {
+      background: var(--accent-crit-bg);
+      border: 1px solid var(--accent-crit);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      animation: softPulse 2s infinite;
+    }
+
+    .alert-content h2 {
+      font-family: var(--f-heading);
+      color: var(--accent-crit);
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .alert-content p {
+      color: var(--text-main);
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .alert-badge {
+      font-family: var(--f-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-crit);
+      background: rgba(0,0,0,0.2);
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(248, 113, 113, 0.3);
+    }
+
+    /* ═══ KPI STRIP ══════════════════════════════════════ */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .kpi-value {
+      font-family: var(--f-heading);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+    }
+
+    /* ═══ SECTION HEADERS ════════════════════════════════ */
+    .section-header {
+      font-family: var(--f-heading);
+      font-size: 24px;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-header::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border-subtle);
+    }
+
+    /* ═══ AP CARDS ═══════════════════════════════════════ */
+    .ap-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .ap-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .ap-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+      border-color: var(--bg-elevated);
+    }
+
+    .ap-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .ap-ssid {
+      font-family: var(--f-heading);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .ap-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-family: var(--f-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-item span { color: var(--text-main); }
+
+    /* Tags */
+    .tag-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .tag-crit { background: var(--accent-crit-bg); color: var(--accent-crit); border: 1px solid rgba(248,113,113,0.2); }
+    .tag-warn { background: var(--accent-high-bg); color: var(--accent-high); border: 1px solid rgba(251,146,60,0.2); }
+    .tag-safe { background: var(--accent-safe-bg); color: var(--accent-safe); border: 1px solid rgba(74,222,128,0.2); }
+    .tag-neutral { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+
+    /* Findings */
+    .finding-list {
+      background: rgba(0,0,0,0.15);
+      border-radius: 8px;
+      padding: 12px 16px;
+    }
+
+    .finding-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      margin-bottom: 8px;
+      color: var(--text-muted);
+    }
+    .finding-item:last-child { margin-bottom: 0; }
+    
+    .finding-item strong { color: var(--text-main); }
+
+    /* Score Panel */
+    .score-panel {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      padding-left: 24px;
+      border-left: 1px solid var(--border-subtle);
+    }
+
+    .score-value {
+      font-family: var(--f-heading);
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 1;
+    }
+
+    .score-label {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .score-risk {
+      margin-top: 8px;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 12px;
+    }
+
+    /* ═══ TABLES ═════════════════════════════════════════ */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-surface);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .data-table th {
+      background: rgba(0,0,0,0.2);
+      text-align: left;
+      padding: 12px 20px;
+      font-family: var(--f-heading);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .data-table td {
+      padding: 14px 20px;
+      font-family: var(--f-mono);
+      font-size: 13px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tbody tr:hover { background: rgba(255,255,255,0.02); }
+
+    .status-ok { color: var(--accent-safe); }
+    .status-bad { color: var(--accent-crit); }
+    .status-warn { color: var(--accent-warn); }
+
+    @media (max-width: 1024px) {
+      .container { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .ap-card { grid-template-columns: 1fr; }
+      .score-panel { text-align: left; align-items: flex-start; padding-left: 0; border-left: none; border-top: 1px solid var(--border-subtle); padding-top: 16px; margin-top: 16px; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ════════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="nav-brand">
+    <div class="nav-logo">Wifi<span>Shield</span></div>
+    <div class="nav-subtitle">Security Intelligence Dashboard</div>
+  </div>
+  <div class="nav-meta">
+    Generated: {{ scan_time }}
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- ═══ SIDEBAR ═══════════════════════════════════════ -->
+  <aside class="sidebar">
+    <div class="summary-card">
+      <div class="summary-title">Risk Distribution</div>
+      
+      <div class="stat-row">
+        <div><span class="stat-dot" style="background: var(--accent-crit);"></span> Critical Risk</div>
+        <div class="stat-count" style="color: var(--accent-crit);">{{ counts.critical }}</div>
+      </div>
+      <div class="stat-row">
+        <div><span class="stat-dot" style="background: var(--accent-high);"></span> High Risk</div>
+        <div class="stat-count" style="color: var(--accent-high);">{{ counts.high }}</div>
+      </div>
+      <div class="stat-row">
+        <div><span class="stat-dot" style="background: var(--accent-warn);"></span> Moderate</div>
+        <div class="stat-count" style="color: var(--accent-warn);">{{ counts.medium }}</div>
+      </div>
+      <div class="stat-row">
+        <div><span class="stat-dot" style="background: var(--accent-safe);"></span> Secure</div>
+        <div class="stat-count" style="color: var(--accent-safe);">{{ counts.safe }}</div>
+      </div>
+      
+      {% if evil_twin_audit.total > 0 %}
+      <div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-subtle);">
+        <div style="font-size: 12px; color: var(--accent-crit); margin-bottom: 8px; font-weight: 600;">⚠ ROGUE APS DETECTED</div>
+        {% for et in evil_twin_audit.flagged %}
+          <div style="font-family: var(--f-mono); font-size: 11px; color: var(--text-muted); margin-bottom: 4px;">{{ et.ssid }}</div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="nav-menu">
+      <a href="#alerts" class="nav-item">Active Alerts</a>
+      <a href="#ai-analysis" class="nav-item">🤖 AI Deep Learning</a>
+      <a href="#ap-scan" class="nav-item">Access Points</a>
+      <a href="#mac-audit" class="nav-item">Device Audit</a>
+    </div>
+  </aside>
+
+  <!-- ═══ MAIN CONTENT ══════════════════════════════════ -->
+  <main class="content">
+
+    <div id="alerts">
+      <!-- MITM ALERT -->
+      {% if arp_audit and arp_audit.attack_detected %}
+      <div class="alert-banner" style="margin-bottom: 16px;">
+        <div class="alert-content">
+          <h2>MAN-IN-THE-MIDDLE ATTACK DETECTED</h2>
+          <p>{{ arp_audit.details }}</p>
+        </div>
+        <div class="alert-badge">MITIGATION: FLUSH ARP</div>
+      </div>
+      {% endif %}
+
+      <!-- DEAUTH ALERT -->
+      {% if deauth_audit and deauth_audit.attack_detected %}
+      <div class="alert-banner">
+        <div class="alert-content">
+          <h2>DEAUTHENTICATION ATTACK DETECTED</h2>
+          <p>System detected {{ deauth_audit.disconnect_count }} rapid forced disconnections during the audit, highly indicative of a targeted Deauth attack. Auto-reconnect should be disabled.</p>
+        </div>
+        <div class="alert-badge">MITIGATION: WPA3 / 802.11w</div>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- KPI STRIP -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-value">{{ total_aps }}</div>
+        <div class="kpi-label">Networks Audited</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value" style="color: {% if evil_twin_audit.total > 0 %}var(--accent-crit){% else %}var(--text-main){% endif %};">{{ evil_twin_audit.total }}</div>
+        <div class="kpi-label">Rogue APs Found</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value" style="color: {% if counts.critical > 0 %}var(--accent-crit){% else %}var(--text-main){% endif %};">{{ counts.critical }}</div>
+        <div class="kpi-label">Critical Networks</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value" style="color: var(--accent-safe);">{{ ai_stats.packets_analyzed }}</div>
+        <div class="kpi-label">Packets AI Scanned</div>
+      </div>
+    </div>
+
+    <!-- AI DEEP LEARNING SECTION -->
+    <div id="ai-analysis" style="margin-top: 32px;">
+      <h2 class="section-header">🤖 AI Deep Learning Analysis</h2>
+      
+      <div class="ap-grid">
+        <div class="ap-card" style="border-color: var(--accent-brand); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.1);">
+          <div style="width: 100%;">
+            <div class="ap-header">
+              <h3 class="ap-ssid" style="color: var(--accent-brand);">Neural Network Inference Results</h3>
+            </div>
+            
+            <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 13px;">
+              The deep learning engine ran a short live traffic capture during this audit, processing <strong>{{ ai_stats.packets_analyzed }}</strong> background packets using the trained LSTM (ARP) and DNN (Beacon) models.
+            </p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+              <!-- ARP Threats -->
+              <div style="background: rgba(0,0,0,0.15); border-radius: 8px; padding: 16px;">
+                <h4 style="font-family: var(--f-mono); color: var(--text-main); margin-bottom: 12px; font-size: 13px; text-transform: uppercase;">LSTM / ARP Anomalies</h4>
+                {% if ai_stats.arp_threats %}
+                  {% for threat in ai_stats.arp_threats %}
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px; background: rgba(248, 113, 113, 0.1); border-left: 2px solid var(--accent-crit); margin-bottom: 8px; border-radius: 4px;">
+                      <span style="font-family: var(--f-mono); font-size: 12px; color: var(--text-main);">MAC: {{ threat.mac }}</span>
+                      <span class="tag tag-crit">{{ threat.confidence }}% CONFIDENCE</span>
+                    </div>
+                  {% endfor %}
+                {% else %}
+                  <div style="display: flex; align-items: center; gap: 8px; color: var(--accent-safe); font-size: 13px;">
+                    <span>✓</span> No sequential ARP anomalies detected in capture.
+                  </div>
+                {% endif %}
+              </div>
+
+              <!-- Evil Twin Threats -->
+              <div style="background: rgba(0,0,0,0.15); border-radius: 8px; padding: 16px;">
+                <h4 style="font-family: var(--f-mono); color: var(--text-main); margin-bottom: 12px; font-size: 13px; text-transform: uppercase;">DNN / Rogue AP Anomalies</h4>
+                {% if ai_stats.evil_twin_threats %}
+                  {% for threat in ai_stats.evil_twin_threats %}
+                    <div style="display: flex; flex-direction: column; gap: 4px; padding: 8px; background: rgba(251, 146, 60, 0.1); border-left: 2px solid var(--accent-high); margin-bottom: 8px; border-radius: 4px;">
+                      <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-family: var(--f-heading); font-size: 14px; color: var(--text-main);">{{ threat.ssid }}</span>
+                        <span class="tag tag-warn">{{ threat.confidence }}% CONFIDENCE</span>
+                      </div>
+                      <span style="font-family: var(--f-mono); font-size: 11px; color: var(--text-muted);">BSSID: {{ threat.bssid }}</span>
+                    </div>
+                  {% endfor %}
+                {% else %}
+                  <div style="display: flex; align-items: center; gap: 8px; color: var(--accent-safe); font-size: 13px;">
+                    <span>✓</span> No anomalous 802.11 management frames detected.
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACCESS POINTS SECTION -->
+    <div id="ap-scan">
+      <h2 class="section-header">Wireless Access Points</h2>
+      
+      <div class="ap-grid">
+        {% if networks %}
+          {% for ap in networks %}
+          {% set sc = ap.security_score %}
+          {% set score = sc.score %}
+          {% set score_color = 'var(--accent-crit)' if score < 30 else ('var(--accent-high)' if score < 55 else ('var(--accent-warn)' if score < 80 else 'var(--accent-safe)')) %}
+          {% set risk_label = 'CRITICAL' if score < 30 else ('HIGH RISK' if score < 55 else ('MODERATE' if score < 80 else 'SECURE')) %}
+
+          <div class="ap-card">
+            <div>
+              <div class="ap-header">
+                <h3 class="ap-ssid" style="color: {% if score < 30 %}var(--accent-crit){% endif %}">{{ ap.ssid or '<HIDDEN SSID>' }}</h3>
+              </div>
+              
+              <div class="ap-meta">
+                <div class="meta-item">BSSID: <span>{{ ap.bssid }}</span></div>
+                <div class="meta-item">Vendor: <span>{{ ap.vendor or 'Unknown' }}</span></div>
+                <div class="meta-item">CH: <span>{{ ap.channel }}</span></div>
+                <div class="meta-item">Signal: <span>{{ ap.signal }}%</span></div>
+                <div class="meta-item">Sec: <span>{{ ap.security }}</span></div>
+              </div>
+
+              <div class="tag-container">
+                {% if ap.encryption_risk == 'CRITICAL' %}<span class="tag tag-crit">WEP / OPEN</span>
+                {% elif ap.encryption_risk == 'MEDIUM' %}<span class="tag tag-warn">TKIP (WEAK)</span>
+                {% else %}<span class="tag tag-safe">WPA2/3 AES</span>{% endif %}
+                
+                {% if ap.is_default_ssid %}<span class="tag tag-warn">DEFAULT SSID</span>{% endif %}
+                {% if ap.wps_enabled %}<span class="tag tag-crit">WPS VULNERABLE</span>{% endif %}
+                {% if ap.broadcast_on %}<span class="tag tag-neutral">BROADCASTING</span>{% endif %}
+              </div>
+
+              <div class="finding-list">
+                {% if sc.findings %}
+                  {% for f in sc.findings %}
+                  {% set fc = 'var(--accent-crit)' if f.severity == 'CRITICAL' else ('var(--accent-high)' if f.severity == 'HIGH' else 'var(--accent-warn)') %}
+                  <div class="finding-item">
+                    <span style="color: {{ fc }}; padding-top:2px;">■</span>
+                    <div>{{ f.label }} <strong style="color: {{ fc }}; margin-left: 6px;">{{ f.deduction }} pts</strong></div>
+                  </div>
+                  {% endfor %}
+                {% else %}
+                  <div class="finding-item">
+                    <span style="color: var(--accent-safe); padding-top:2px;">■</span>
+                    <div style="color: var(--text-main);">No critical findings detected. Network is properly configured.</div>
+                  </div>
+                {% endif %}
+                
+                {% if ap.audit_result %}
+                  <div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 12px; color: var(--text-faint);">
+                    <strong style="color: var(--accent-brand);">Recommendation:</strong> {{ ap.audit_result.recommendation }}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+
+            <div class="score-panel">
+              <div class="score-value" style="color: {{ score_color }};">{{ score }}</div>
+              <div class="score-label">Security Score</div>
+              <div class="score-risk" style="background: {{ score_color }}20; color: {{ score_color }};">{{ risk_label }}</div>
+            </div>
+          </div>
+          {% endfor %}
+        {% else %}
+          <div style="padding: 40px; text-align: center; border: 1px dashed var(--border-subtle); border-radius: var(--radius);">
+            <div style="font-size: 48px; margin-bottom: 16px;">📡</div>
+            <h3 style="font-family: var(--f-heading); color: var(--text-muted);">No Networks Detected</h3>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- MAC AUDIT SECTION -->
+    <div id="mac-audit">
+      <h2 class="section-header">Local Device Audit (MAC Whitelist)</h2>
+      
+      {% set devices_all = mac_audit.get('authorized', []) + mac_audit.get('unauthorized', []) + mac_audit.get('unknown_status', []) %}
+      
+      {% if devices_all %}
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>IP Address</th>
+            <th>MAC Address</th>
+            <th>Type</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for d in mac_audit.get('authorized', []) %}
+          <tr>
+            <td style="color: var(--text-main);">{{ d.ip }}</td>
+            <td style="color: var(--text-muted);">{{ d.mac }}</td>
+            <td style="color: var(--text-faint);">{{ d.type }}</td>
+            <td class="status-ok">AUTHORIZED</td>
+          </tr>
+          {% endfor %}
+          
+          {% for d in mac_audit.get('unauthorized', []) %}
+          <tr>
+            <td style="color: var(--text-main);">{{ d.ip }}</td>
+            <td style="color: var(--text-muted);">{{ d.mac }}</td>
+            <td style="color: var(--text-faint);">{{ d.type }}</td>
+            <td class="status-bad">UNAUTHORIZED</td>
+          </tr>
+          {% endfor %}
+          
+          {% for d in mac_audit.get('unknown_status', []) %}
+          <tr>
+            <td style="color: var(--text-main);">{{ d.ip }}</td>
+            <td style="color: var(--text-muted);">{{ d.mac }}</td>
+            <td style="color: var(--text-faint);">{{ d.type }}</td>
+            <td class="status-warn">NO WHITELIST</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div style="padding: 40px; text-align: center; border: 1px dashed var(--border-subtle); border-radius: var(--radius);">
+        <p style="color: var(--text-muted);">No devices found in local ARP table.</p>
+      </div>
+      {% endif %}
+      
+      <p style="font-size: 12px; color: var(--text-faint); margin-top: 12px;">{{ mac_audit.get('lecture_note', '') }}</p>
+    </div>
+
+  </main>
+</div>
+
+</body>
+</html>

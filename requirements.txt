@@ -1,0 +1,5 @@
+rich
+jinja2
+scapy
+numpy
+tensorflow
